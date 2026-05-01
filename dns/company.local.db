@@ -1,0 +1,13 @@
+$TTL 86400
+@   IN  SOA dns.company.local. root.company.local. (
+        20240301
+        3600
+        1800
+        604800
+        86400 )
+
+@       IN  NS  dns.company.local.
+dns     IN  A   192.168.1.20
+web     IN  A   192.168.1.21
+db      IN  A   192.168.1.23
+employee IN A   192.168.1.21
